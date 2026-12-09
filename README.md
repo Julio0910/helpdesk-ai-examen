@@ -24,4 +24,4 @@ Bitext Customer Support Training Dataset
 https://huggingface.co/datasets/bitext/Bitext-customer-support-llm-chatbot-training-dataset
 
 ## Aplicación web
-Agregar aquí la URL pública de Streamlit.
+https://appdesk-ai-examen-twwcqqkxqwpyylwakuwujg.streamlit.app/
